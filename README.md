@@ -7,6 +7,7 @@
 - [原型库首页](https://xifan110zhou-netizen.github.io/jhr-prototypes/)
 - [假期方案](https://xifan110zhou-netizen.github.io/jhr-prototypes/leave-plan/)
 - [考勤结果与异常处理](https://xifan110zhou-netizen.github.io/jhr-prototypes/attendance-results/)
+- [薪酬交互 Demo](https://xifan110zhou-netizen.github.io/jhr-prototypes/payroll/)
 
 ## 原型目录
 
@@ -14,6 +15,7 @@
 |---|---|---|
 | 假期方案 | `leave-plan/` | 六个管理模块、员工端、请销假、批次余额和审批联动 |
 | 考勤结果与异常处理 | `attendance-results/` | 补卡规则、打卡记录、异常结果、员工补卡与导入步骤的静态点击原型 |
+| 薪酬交互 Demo | `payroll/` | 算薪规则、算薪方案、算薪流程和有效算薪区间 |
 
 ## 后续新增原型
 
